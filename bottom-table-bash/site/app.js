@@ -120,7 +120,7 @@
 
   dash.loader("matches", {
     description:
-      "One row per fixture from Fixture Download, the feed the sheet imports. Kickoffs go from UK time to UTC, and two club names are spelled as Opta spells them.",
+      "One row per fixture from Fixture Download, the source the sheet imports. Kickoffs are turned into UTC, and two club names are spelled as Opta spells them.",
     fn: ({ answer }) => {
       if (!answer || !answer.values)
         throw new Error("The sheet returned no rows.");
@@ -138,7 +138,11 @@
       const kickoff = (text) => {
         const p = /^(\d{1,2})\/(\d{1,2})\/(\d{4}) (\d{1,2}):(\d{2})/.exec(text);
         if (p) return toUtc(+p[3], +p[2], +p[1], +p[4], +p[5]);
-        return null;
+        // The JSON feed's kickoffs arrive in UTC already.
+        const iso = /^\d{4}-\d{2}-\d{2}T[\d:.]+Z$/.test(text)
+          ? new Date(text)
+          : null;
+        return iso && !Number.isNaN(iso.getTime()) ? iso.toISOString() : null;
       };
       const known = new Set(OPTA.map(([club]) => club));
       const rows = answer.values

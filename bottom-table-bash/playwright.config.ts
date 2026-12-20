@@ -10,7 +10,7 @@ export default defineConfig({
     command:
       'npx wrangler dev --env="" --ip 127.0.0.1 --port 8788 --show-interactive-dev-session=false',
     cwd: "..",
-    url: "http://127.0.0.1:8788/bash-8qmkys6x/",
+    url: "http://127.0.0.1:8788/bottom-table-bash/",
     env: { WRANGLER_SEND_METRICS: "false" },
     reuseExistingServer: !process.env.CI,
     timeout: 120000,

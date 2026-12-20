@@ -12,7 +12,7 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "none",
-    "run_worker_first": ["/bash-8qmkys6x", "/bash-8qmkys6x/*"],
+    "run_worker_first": ["/bottom-table-bash", "/bottom-table-bash/*"],
   },
   "env": {
     "preview": {
@@ -24,7 +24,7 @@
         "directory": "./dist",
         "binding": "ASSETS",
         "not_found_handling": "none",
-        "run_worker_first": ["/bash-8qmkys6x", "/bash-8qmkys6x/*"],
+        "run_worker_first": ["/bottom-table-bash", "/bottom-table-bash/*"],
       },
     },
   },

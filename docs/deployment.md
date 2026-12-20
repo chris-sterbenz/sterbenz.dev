@@ -2,7 +2,7 @@
 
 ## Design
 
-Astro builds static HTML and CSS. Cloudflare Workers Static Assets serves `dist/`; there is no server adapter. The one Worker script, `bottom-table-bash/worker/index.js`, runs only for the unlisted `/bash-8qmkys6x` page and its results feed (`assets.run_worker_first`); every other request is served as a static asset without it. See [its README](../bottom-table-bash/README.md).
+Astro builds static HTML and CSS. Cloudflare Workers Static Assets serves `dist/`; there is no server adapter. The one Worker script, `bottom-table-bash/worker/index.js`, runs only for the unlisted `/bottom-table-bash` page and its results feed (`assets.run_worker_first`); every other request is served as a static asset without it. See [its README](../bottom-table-bash/README.md).
 
 `wrangler.jsonc` owns the Worker, assets, account selection, and custom domain. GitHub Actions owns validation and production releases. This is push-based GitOps: a merge to `main` reconciles the checked-in configuration. It does not continuously detect dashboard drift.
 

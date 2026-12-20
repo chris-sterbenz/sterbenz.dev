@@ -1,7 +1,7 @@
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { readFileSync } from "node:fs";
-import { PAGE_PATH, parseCsv } from "../worker/lib.js";
+import { PAGE_PATH, parseCsv, readJsonFeed } from "../worker/lib.js";
 
 const feed = parseCsv(
   readFileSync(new URL("./fixtures/feed.csv", import.meta.url), "utf8"),
@@ -55,6 +55,24 @@ test("recomputes the sheet's scores from the results feed", async ({
     ),
   ).toBe(true);
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+});
+
+test("reads the JSON feed's rows, with UTC kickoffs, the same way", async ({
+  page,
+}) => {
+  // The saved JSON feed holds the same 155 results the sheet had counted.
+  const body = readFileSync(
+    new URL("./fixtures/live-feed.json", import.meta.url),
+    "utf8",
+  );
+  const rows = await readJsonFeed((async () => new Response(body)) as never);
+  await serve(page, rows);
+  await page.goto(`${PAGE_PATH}/`);
+  const rowsOnPage = page.locator("#leaderboard .btb-row");
+  const expected = [...sheet.players].sort((a, b) => b.delta - a.delta);
+  for (const [i, p] of expected.entries())
+    await expect(rowsOnPage.nth(i).locator(".val")).toHaveText(signed(p.delta));
+  await expect(page.locator('[data-draw="t-counted"]')).toHaveText("155");
 });
 
 test("picks up new results without a reload", async ({ page }) => {

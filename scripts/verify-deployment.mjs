@@ -36,7 +36,7 @@ async function verify() {
   );
   if (missing.status !== 404) throw new Error("Unknown paths must return 404");
   // The unlisted Bottom Table Bash page and its live results relay.
-  const bash = await fetch(new URL("/bash-8qmkys6x/", origin), options);
+  const bash = await fetch(new URL("/bottom-table-bash/", origin), options);
   if (!bash.ok || !bash.headers.get("x-robots-tag")?.includes("noindex"))
     throw new Error("Bottom Table Bash page is unavailable");
   if (
@@ -45,7 +45,7 @@ async function verify() {
   )
     throw new Error("Bottom Table Bash page must open as a web page");
   const results = await fetch(
-    new URL("/bash-8qmkys6x/data.json", origin),
+    new URL("/bottom-table-bash/data.json", origin),
     options,
   );
   // The feed is a third party, so its failure warns rather than failing the release.
