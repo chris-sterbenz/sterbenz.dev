@@ -91,6 +91,10 @@ test("is unlisted: not linked from the site and kept out of search", async ({
   expect(await home.text()).not.toContain(PAGE_PATH);
   const response = await page.goto(`${PAGE_PATH}/`);
   expect(response?.headers()["x-robots-tag"]).toContain("noindex");
+  // It opens as a web page, not a file download.
+  expect(response?.headers()["content-type"]).toMatch(/^text\/html/);
+  expect(response?.headers()["content-disposition"]).toBeUndefined();
+  await expect(page).toHaveTitle("Bottom Table Bash standings");
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
     "content",
     /noindex/,

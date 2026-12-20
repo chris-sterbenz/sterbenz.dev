@@ -20,7 +20,10 @@ const env = {
   ASSETS: {
     fetch: async (request) =>
       new Response(`asset ${new URL(request.url).pathname}`, {
-        headers: { "Content-Security-Policy": "default-src 'none'" },
+        headers: {
+          "Content-Security-Policy": "default-src 'none'",
+          "Content-Disposition": "attachment",
+        },
       }),
   },
 };
@@ -117,6 +120,7 @@ test("the page gets its own script-allowing policy and stays out of search", asy
   assert.doesNotMatch(csp, /unsafe/);
   assert.match(response.headers.get("x-robots-tag"), /noindex/);
   assert.equal(response.headers.get("cache-control"), "no-cache");
+  assert.equal(response.headers.get("content-disposition"), null);
 });
 
 test("the bare path redirects to the page", async () => {

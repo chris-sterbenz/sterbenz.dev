@@ -39,6 +39,11 @@ async function verify() {
   const bash = await fetch(new URL("/bash-8qmkys6x/", origin), options);
   if (!bash.ok || !bash.headers.get("x-robots-tag")?.includes("noindex"))
     throw new Error("Bottom Table Bash page is unavailable");
+  if (
+    !bash.headers.get("content-type")?.startsWith("text/html") ||
+    bash.headers.get("content-disposition")
+  )
+    throw new Error("Bottom Table Bash page must open as a web page");
   const results = await fetch(
     new URL("/bash-8qmkys6x/data.json", origin),
     options,

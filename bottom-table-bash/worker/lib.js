@@ -122,6 +122,8 @@ export async function handle(request, env, ctx, fetcher = fetch) {
   const response = new Response(asset.body, asset);
   for (const [name, value] of Object.entries(PAGE_HEADERS))
     response.headers.set(name, value);
+  // Always open in the browser, never as a download.
+  response.headers.delete("Content-Disposition");
   if (url.pathname.endsWith("/") || url.pathname.endsWith(".html"))
     response.headers.set("Cache-Control", "no-cache");
   return response;
