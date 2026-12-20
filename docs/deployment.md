@@ -2,7 +2,7 @@
 
 ## Design
 
-Astro builds static HTML and CSS. Cloudflare Workers Static Assets serves `dist/`; there is no application Worker script or server adapter.
+Astro builds static HTML and CSS. Cloudflare Workers Static Assets serves `dist/`; there is no server adapter. The one Worker script, `bottom-table-bash/worker/index.js`, runs only for the unlisted `/bottom-table-bash` page and its results feed (`assets.run_worker_first`); every other request is served as a static asset without it. See [its README](../bottom-table-bash/README.md).
 
 `wrangler.jsonc` owns the Worker, assets, account selection, and custom domain. GitHub Actions owns validation and production releases. This is push-based GitOps: a merge to `main` reconciles the checked-in configuration. It does not continuously detect dashboard drift.
 
@@ -59,7 +59,7 @@ This writes only the separate preview Worker. The preview URL is public and serv
 
 ## Rollback
 
-Revert the faulty merge through a PR and merge the revert. Actions deploys the reverted content as a new commit and verifies it. For urgent recovery, redeploy a known-good Worker version in Cloudflare, then immediately reconcile through a revert PR. This static site has no persistent data or database migrations.
+Revert the faulty merge through a PR and merge the revert. Actions deploys the reverted content as a new commit and verifies it. For urgent recovery, redeploy a known-good Worker version in Cloudflare, then immediately reconcile through a revert PR. The site has no persistent data or database migrations.
 
 ## Source ownership and deferred work
 

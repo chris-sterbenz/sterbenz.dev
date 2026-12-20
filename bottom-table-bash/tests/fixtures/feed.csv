@@ -1,0 +1,381 @@
+Match Number,Round Number,Date,,Home Team,Away Team,Result
+1,1,21/08/2026 20:00,"Stadium, Town",Arsenal,Coventry,3 - 0
+2,1,22/08/2026 12:30,"Stadium, Town",Hull,Man Utd,2 - 0
+3,1,22/08/2026 15:00,"Stadium, Town",Everton,Crystal Palace,2 - 0
+4,1,22/08/2026 15:00,"Stadium, Town",Ipswich,Sunderland,2 - 1
+5,1,22/08/2026 15:00,"Stadium, Town",Nott'm Forest,Leeds,0 - 1
+6,1,22/08/2026 17:30,"Stadium, Town",Brentford,Spurs,3 - 0
+7,1,23/08/2026 14:00,"Stadium, Town",Brighton,Aston Villa,4 - 0
+8,1,23/08/2026 14:00,"Stadium, Town",Man City,Bournemouth,2 - 1
+9,1,23/08/2026 16:30,"Stadium, Town",Newcastle,Liverpool,2 - 2
+10,1,24/08/2026 20:00,"Stadium, Town",Fulham,Chelsea,2 - 3
+15,2,28/08/2026 20:00,"Stadium, Town",Crystal Palace,Man City,1 - 4
+17,2,29/08/2026 12:30,"Stadium, Town",Liverpool,Nott'm Forest,2 - 2
+11,2,29/08/2026 15:00,"Stadium, Town",Bournemouth,Everton,1 - 1
+14,2,29/08/2026 15:00,"Stadium, Town",Coventry,Hull,0 - 1
+20,2,29/08/2026 17:30,"Stadium, Town",Spurs,Newcastle,0 - 2
+13,2,30/08/2026 14:00,"Stadium, Town",Chelsea,Brighton,4 - 3
+16,2,30/08/2026 14:00,"Stadium, Town",Leeds,Brentford,1 - 1
+19,2,30/08/2026 14:00,"Stadium, Town",Sunderland,Fulham,1 - 0
+18,2,30/08/2026 16:30,"Stadium, Town",Man Utd,Ipswich,5 - 2
+12,2,31/08/2026 20:00,"Stadium, Town",Aston Villa,Arsenal,0 - 1
+27,3,46121.83333,"Stadium, Town",Ipswich,Liverpool,0 - 2
+29,3,46151.52083,"Stadium, Town",Newcastle,Bournemouth,2 - 2
+22,3,46151.625,"Stadium, Town",Brentford,Sunderland,1 - 1
+23,3,46151.625,"Stadium, Town",Brighton,Leeds,1 - 1
+25,3,46151.625,"Stadium, Town",Fulham,Crystal Palace,2 - 3
+28,3,46151.625,"Stadium, Town",Man City,Coventry,1 - 0
+30,3,46151.625,"Stadium, Town",Nott'm Forest,Spurs,0 - 0
+26,3,46151.72917,"Stadium, Town",Hull,Aston Villa,0 - 0
+24,3,46182.58333,"Stadium, Town",Everton,Man Utd,2 - 2
+21,3,46182.6875,"Stadium, Town",Arsenal,Chelsea,2 - 1
+31,4,46365.625,"Stadium, Town",Bournemouth,Brentford,2 - 2
+32,4,46365.625,"Stadium, Town",Aston Villa,Nott'm Forest,1 - 2
+33,4,46365.625,"Stadium, Town",Chelsea,Hull,2 - 2
+35,4,46365.625,"Stadium, Town",Crystal Palace,Ipswich,2 - 3
+37,4,46365.625,"Stadium, Town",Liverpool,Fulham,0 - 0
+40,4,46365.72917,"Stadium, Town",Spurs,Everton,0 - 0
+39,4,46365.83333,"Stadium, Town",Sunderland,Arsenal,0 - 2
+34,4,13/09/2026 14:00,"Stadium, Town",Coventry,Brighton,0 - 5
+38,4,13/09/2026 16:30,"Stadium, Town",Man Utd,Man City,0 - 1
+36,4,14/09/2026 20:00,"Stadium, Town",Leeds,Newcastle,4 - 1
+42,5,18/09/2026 20:00,"Stadium, Town",Brentford,Chelsea,3 - 0
+50,5,19/09/2026 12:30,"Stadium, Town",Spurs,Aston Villa,2 - 3
+43,5,19/09/2026 15:00,"Stadium, Town",Brighton,Arsenal,3 - 0
+44,5,19/09/2026 15:00,"Stadium, Town",Everton,Ipswich,1 - 0
+48,5,19/09/2026 15:00,"Stadium, Town",Newcastle,Hull,2 - 1
+49,5,19/09/2026 17:30,"Stadium, Town",Nott'm Forest,Coventry,0 - 1
+41,5,20/09/2026 14:00,"Stadium, Town",Bournemouth,Liverpool,0 - 1
+46,5,20/09/2026 14:00,"Stadium, Town",Leeds,Crystal Palace,0 - 0
+47,5,20/09/2026 14:00,"Stadium, Town",Man City,Sunderland,5 - 3
+45,5,20/09/2026 16:30,"Stadium, Town",Fulham,Man Utd,1 - 1
+51,6,46305.52083,"Stadium, Town",Arsenal,Leeds,2 - 1
+52,6,46305.625,"Stadium, Town",Aston Villa,Brentford,2 - 2
+53,6,46305.625,"Stadium, Town",Chelsea,Bournemouth,5 - 1
+57,6,46305.625,"Stadium, Town",Ipswich,Fulham,2 - 1
+60,6,46305.625,"Stadium, Town",Sunderland,Brighton,0 - 2
+59,6,46305.72917,"Stadium, Town",Man Utd,Spurs,1 - 1
+55,6,46336.58333,"Stadium, Town",Crystal Palace,Nott'm Forest,3 - 1
+56,6,46336.58333,"Stadium, Town",Hull,Everton,2 - 2
+58,6,46336.6875,"Stadium, Town",Liverpool,Man City,0 - 3
+54,6,46366.83333,"Stadium, Town",Coventry,Newcastle,4 - 1
+64,7,17/10/2026 12:30,"Stadium, Town",Everton,Chelsea,0 - 2
+62,7,17/10/2026 15:00,"Stadium, Town",Brentford,Liverpool,1 - 2
+65,7,17/10/2026 15:00,"Stadium, Town",Fulham,Hull,1 - 0
+67,7,17/10/2026 15:00,"Stadium, Town",Man City,Ipswich,3 - 2
+68,7,17/10/2026 17:30,"Stadium, Town",Newcastle,Aston Villa,0 - 1
+61,7,18/10/2026 14:00,"Stadium, Town",Bournemouth,Sunderland,2 - 0
+63,7,18/10/2026 14:00,"Stadium, Town",Brighton,Crystal Palace,5 - 0
+66,7,18/10/2026 14:00,"Stadium, Town",Leeds,Man Utd,1 - 1
+69,7,18/10/2026 16:30,"Stadium, Town",Nott'm Forest,Arsenal,0 - 1
+70,7,19/10/2026 20:00,"Stadium, Town",Spurs,Coventry,3 - 1
+77,8,23/10/2026 20:00,"Stadium, Town",Ipswich,Nott'm Forest,1 - 1
+72,8,24/10/2026 12:30,"Stadium, Town",Aston Villa,Man City,2 - 1
+71,8,24/10/2026 15:00,"Stadium, Town",Arsenal,Everton,2 - 0
+74,8,24/10/2026 15:00,"Stadium, Town",Coventry,Fulham,0 - 1
+73,8,24/10/2026 17:30,"Stadium, Town",Chelsea,Spurs,0 - 2
+75,8,25/10/2026 14:00,"Stadium, Town",Crystal Palace,Newcastle,0 - 2
+76,8,25/10/2026 14:00,"Stadium, Town",Hull,Brentford,1 - 1
+78,8,25/10/2026 14:00,"Stadium, Town",Liverpool,Brighton,2 - 0
+79,8,25/10/2026 14:00,"Stadium, Town",Man Utd,Bournemouth,0 - 3
+80,8,25/10/2026 16:30,"Stadium, Town",Sunderland,Leeds,0 - 0
+84,9,31/10/2026 12:30,"Stadium, Town",Chelsea,Man Utd,2 - 0
+81,9,31/10/2026 15:00,"Stadium, Town",Bournemouth,Leeds,2 - 0
+83,9,31/10/2026 15:00,"Stadium, Town",Brentford,Nott'm Forest,2 - 0
+85,9,31/10/2026 15:00,"Stadium, Town",Coventry,Sunderland,3 - 1
+86,9,31/10/2026 15:00,"Stadium, Town",Hull,Ipswich,2 - 2
+88,9,31/10/2026 15:00,"Stadium, Town",Man City,Brighton,0 - 1
+90,9,31/10/2026 17:30,"Stadium, Town",Spurs,Crystal Palace,2 - 0
+82,9,31/10/2026 20:00,"Stadium, Town",Aston Villa,Fulham,1 - 1
+87,9,46033.6875,"Stadium, Town",Liverpool,Arsenal,0 - 1
+89,9,46064.83333,"Stadium, Town",Newcastle,Everton,0 - 1
+94,10,46184.83333,"Stadium, Town",Everton,Coventry,3 - 1
+97,10,46214.52083,"Stadium, Town",Leeds,Spurs,1 - 0
+91,10,46214.625,"Stadium, Town",Arsenal,Hull,1 - 0
+95,10,46214.625,"Stadium, Town",Fulham,Newcastle,1 - 1
+99,10,46214.72917,"Stadium, Town",Nott'm Forest,Man City,3 - 1
+92,10,46245.58333,"Stadium, Town",Brighton,Brentford,2 - 0
+93,10,46245.58333,"Stadium, Town",Crystal Palace,Liverpool,1 - 3
+96,10,46245.58333,"Stadium, Town",Ipswich,Bournemouth,1 - 2
+100,10,46245.58333,"Stadium, Town",Sunderland,Chelsea,1 - 0
+98,10,46245.6875,"Stadium, Town",Man Utd,Aston Villa,4 - 4
+108,11,21/11/2026 12:30,"Stadium, Town",Man City,Fulham,1 - 1
+101,11,21/11/2026 15:00,"Stadium, Town",Bournemouth,Nott'm Forest,2 - 0
+102,11,21/11/2026 15:00,"Stadium, Town",Aston Villa,Sunderland,0 - 0
+104,11,21/11/2026 15:00,"Stadium, Town",Chelsea,Leeds,1 - 4
+105,11,21/11/2026 15:00,"Stadium, Town",Coventry,Crystal Palace,3 - 2
+110,11,21/11/2026 15:00,"Stadium, Town",Spurs,Ipswich,2 - 0
+109,11,21/11/2026 17:30,"Stadium, Town",Newcastle,Arsenal,2 - 2
+106,11,22/11/2026 14:00,"Stadium, Town",Hull,Brighton,2 - 0
+107,11,22/11/2026 16:30,"Stadium, Town",Liverpool,Man Utd,4 - 0
+103,11,23/11/2026 20:00,"Stadium, Town",Brentford,Everton,4 - 0
+119,12,27/11/2026 20:00,"Stadium, Town",Nott'm Forest,Chelsea,3 - 2
+117,12,28/11/2026 15:00,"Stadium, Town",Leeds,Coventry,3 - 0
+118,12,28/11/2026 15:00,"Stadium, Town",Man Utd,Brentford,0 - 4
+116,12,28/11/2026 17:30,"Stadium, Town",Ipswich,Aston Villa,2 - 2
+114,12,29/11/2026 12:00,"Stadium, Town",Everton,Liverpool,1 - 1
+112,12,29/11/2026 14:05,"Stadium, Town",Brighton,Newcastle,0 - 1
+113,12,29/11/2026 14:05,"Stadium, Town",Crystal Palace,Hull,2 - 3
+115,12,29/11/2026 14:05,"Stadium, Town",Fulham,Bournemouth,1 - 2
+120,12,29/11/2026 14:05,"Stadium, Town",Sunderland,Spurs,0 - 2
+111,12,29/11/2026 16:30,"Stadium, Town",Arsenal,Man City,2 - 2
+125,13,46034.83333,"Stadium, Town",Coventry,Ipswich,2 - 0
+124,13,46065.8125,"Stadium, Town",Chelsea,Crystal Palace,2 - 1
+126,13,46065.8125,"Stadium, Town",Hull,Nott'm Forest,1 - 1
+127,13,46065.8125,"Stadium, Town",Liverpool,Sunderland,2 - 1
+128,13,46065.8125,"Stadium, Town",Man City,Leeds,2 - 0
+121,13,46065.84375,"Stadium, Town",Bournemouth,Brighton,0 - 0
+122,13,46065.84375,"Stadium, Town",Aston Villa,Everton,2 - 1
+123,13,46065.84375,"Stadium, Town",Brentford,Arsenal,1 - 1
+129,13,46065.84375,"Stadium, Town",Newcastle,Man Utd,2 - 1
+130,13,46093.83333,"Stadium, Town",Spurs,Fulham,1 - 1
+134,14,46154.52083,"Stadium, Town",Chelsea,Liverpool,3 - 0
+131,14,46154.625,"Stadium, Town",Bournemouth,Hull,0 - 2
+132,14,46154.625,"Stadium, Town",Aston Villa,Crystal Palace,3 - 3
+136,14,46154.625,"Stadium, Town",Leeds,Ipswich,2 - 1
+137,14,46154.69097,"Stadium, Town",Man Utd,Coventry,3 - 1
+139,14,46154.72917,"Stadium, Town",Nott'm Forest,Brighton,0 - 0
+133,14,46154.83333,"Stadium, Town",Brentford,Man City,1 - 1
+135,14,46185.58333,"Stadium, Town",Everton,Fulham,2 - 2
+138,14,46185.58333,"Stadium, Town",Newcastle,Sunderland,0 - 1
+140,14,46185.6875,"Stadium, Town",Spurs,Arsenal,1 - 1
+145,15,46368.625,"Stadium, Town",Fulham,Brentford,0 - 2
+147,15,46368.625,"Stadium, Town",Ipswich,Newcastle,0 - 3
+148,15,46368.625,"Stadium, Town",Liverpool,Leeds,0 - 0
+149,15,46368.72917,"Stadium, Town",Man City,Chelsea,3 - 3
+141,15,13/12/2026 14:00,"Stadium, Town",Arsenal,Bournemouth,4 - 1
+142,15,13/12/2026 14:00,"Stadium, Town",Brighton,Everton,2 - 1
+150,15,13/12/2026 14:00,"Stadium, Town",Sunderland,Nott'm Forest,2 - 2
+143,15,13/12/2026 16:30,"Stadium, Town",Coventry,Aston Villa,0 - 6
+144,15,13/12/2026 19:00,"Stadium, Town",Crystal Palace,Man Utd,2 - 1
+146,15,14/12/2026 20:00,"Stadium, Town",Hull,Spurs,2 - 0
+153,16,19/12/2026 12:30,"Stadium, Town",Brentford,Newcastle,1 - 4
+151,16,19/12/2026 15:00,"Stadium, Town",Bournemouth,Coventry,1 - 1
+156,16,19/12/2026 15:00,"Stadium, Town",Leeds,Fulham,3 - 0
+158,16,19/12/2026 15:00,"Stadium, Town",Man City,Hull,2 - 1
+157,16,19/12/2026 17:30,"Stadium, Town",Liverpool,Spurs,2 - 1
+154,16,20/12/2026 14:00,"Stadium, Town",Brighton,Ipswich,
+159,16,20/12/2026 14:00,"Stadium, Town",Nott'm Forest,Everton,
+160,16,20/12/2026 14:00,"Stadium, Town",Sunderland,Crystal Palace,
+152,16,20/12/2026 16:30,"Stadium, Town",Arsenal,Man Utd,
+155,16,21/12/2026 20:00,"Stadium, Town",Chelsea,Aston Villa,
+161,17,26/12/2026 12:30,"Stadium, Town",Aston Villa,Leeds,
+164,17,26/12/2026 15:00,"Stadium, Town",Everton,Sunderland,
+165,17,26/12/2026 15:00,"Stadium, Town",Fulham,Brighton,
+167,17,26/12/2026 15:00,"Stadium, Town",Ipswich,Brentford,
+170,17,26/12/2026 15:00,"Stadium, Town",Spurs,Bournemouth,
+166,17,26/12/2026 17:30,"Stadium, Town",Hull,Liverpool,
+169,17,26/12/2026 20:00,"Stadium, Town",Newcastle,Man City,
+162,17,27/12/2026 14:00,"Stadium, Town",Coventry,Chelsea,
+168,17,27/12/2026 16:30,"Stadium, Town",Man Utd,Nott'm Forest,
+163,17,27/12/2026 19:00,"Stadium, Town",Crystal Palace,Arsenal,
+176,18,29/12/2026 19:30,"Stadium, Town",Hull,Leeds,
+180,18,29/12/2026 19:30,"Stadium, Town",Spurs,Brighton,
+174,18,29/12/2026 20:15,"Stadium, Town",Everton,Man City,
+172,18,30/12/2026 19:30,"Stadium, Town",Coventry,Brentford,
+173,18,30/12/2026 19:30,"Stadium, Town",Crystal Palace,Bournemouth,
+175,18,30/12/2026 19:30,"Stadium, Town",Fulham,Arsenal,
+178,18,30/12/2026 19:30,"Stadium, Town",Man Utd,Sunderland,
+179,18,30/12/2026 19:30,"Stadium, Town",Newcastle,Nott'm Forest,
+171,18,30/12/2026 20:15,"Stadium, Town",Aston Villa,Liverpool,
+177,18,30/12/2026 20:15,"Stadium, Town",Ipswich,Chelsea,
+186,19,46388.83333,"Stadium, Town",Leeds,Everton,
+184,19,46419.52083,"Stadium, Town",Brighton,Man Utd,
+182,19,46419.625,"Stadium, Town",Arsenal,Ipswich,
+183,19,46419.625,"Stadium, Town",Brentford,Crystal Palace,
+187,19,46419.625,"Stadium, Town",Liverpool,Coventry,
+189,19,46419.625,"Stadium, Town",Nott'm Forest,Fulham,
+190,19,46419.625,"Stadium, Town",Sunderland,Hull,
+181,19,46419.72917,"Stadium, Town",Bournemouth,Aston Villa,
+185,19,46447.58333,"Stadium, Town",Chelsea,Newcastle,
+188,19,46447.6875,"Stadium, Town",Man City,Spurs,
+191,20,46508.8125,"Stadium, Town",Arsenal,Brentford,
+192,20,46508.8125,"Stadium, Town",Brighton,Bournemouth,
+194,20,46508.8125,"Stadium, Town",Everton,Aston Villa,
+199,20,46508.8125,"Stadium, Town",Nott'm Forest,Hull,
+200,20,46508.84375,"Stadium, Town",Sunderland,Liverpool,
+193,20,46539.8125,"Stadium, Town",Crystal Palace,Chelsea,
+195,20,46539.8125,"Stadium, Town",Fulham,Spurs,
+196,20,46539.8125,"Stadium, Town",Ipswich,Coventry,
+197,20,46539.84375,"Stadium, Town",Leeds,Man City,
+198,20,46569.83333,"Stadium, Town",Man Utd,Newcastle,
+205,21,16/01/2027 12:30,"Stadium, Town",Coventry,Everton,
+204,21,16/01/2027 15:00,"Stadium, Town",Chelsea,Sunderland,
+206,21,16/01/2027 15:00,"Stadium, Town",Hull,Arsenal,
+207,21,16/01/2027 15:00,"Stadium, Town",Liverpool,Crystal Palace,
+208,21,16/01/2027 15:00,"Stadium, Town",Man City,Nott'm Forest,
+209,21,16/01/2027 15:00,"Stadium, Town",Newcastle,Fulham,
+202,21,16/01/2027 17:30,"Stadium, Town",Aston Villa,Man Utd,
+201,21,17/01/2027 14:00,"Stadium, Town",Bournemouth,Ipswich,
+210,21,17/01/2027 16:30,"Stadium, Town",Spurs,Leeds,
+203,21,18/01/2027 20:00,"Stadium, Town",Brentford,Brighton,
+215,22,23/01/2027 15:00,"Stadium, Town",Fulham,Aston Villa,
+216,22,23/01/2027 15:00,"Stadium, Town",Ipswich,Hull,
+211,22,23/01/2027 17:30,"Stadium, Town",Arsenal,Newcastle,
+212,22,23/01/2027 20:00,"Stadium, Town",Brighton,Man City,
+213,22,24/01/2027 14:00,"Stadium, Town",Crystal Palace,Spurs,
+214,22,24/01/2027 14:00,"Stadium, Town",Everton,Brentford,
+219,22,24/01/2027 14:00,"Stadium, Town",Nott'm Forest,Bournemouth,
+220,22,24/01/2027 14:00,"Stadium, Town",Sunderland,Coventry,
+218,22,24/01/2027 16:30,"Stadium, Town",Man Utd,Liverpool,
+217,22,25/01/2027 20:00,"Stadium, Town",Leeds,Chelsea,
+227,23,30/01/2027 12:30,"Stadium, Town",Liverpool,Everton,
+222,23,30/01/2027 15:00,"Stadium, Town",Aston Villa,Ipswich,
+229,23,30/01/2027 15:00,"Stadium, Town",Newcastle,Brighton,
+224,23,30/01/2027 17:30,"Stadium, Town",Chelsea,Nott'm Forest,
+221,23,31/01/2027 14:00,"Stadium, Town",Bournemouth,Fulham,
+225,23,31/01/2027 14:00,"Stadium, Town",Coventry,Leeds,
+226,23,31/01/2027 14:00,"Stadium, Town",Hull,Crystal Palace,
+230,23,31/01/2027 14:00,"Stadium, Town",Spurs,Sunderland,
+228,23,31/01/2027 16:30,"Stadium, Town",Man City,Arsenal,
+223,23,46389.83333,"Stadium, Town",Brentford,Man Utd,
+231,24,46540.625,"Stadium, Town",Arsenal,Liverpool,
+232,24,46540.625,"Stadium, Town",Brighton,Hull,
+233,24,46540.625,"Stadium, Town",Crystal Palace,Coventry,
+234,24,46540.625,"Stadium, Town",Everton,Newcastle,
+235,24,46540.625,"Stadium, Town",Fulham,Man City,
+236,24,46540.625,"Stadium, Town",Ipswich,Spurs,
+237,24,46540.625,"Stadium, Town",Leeds,Bournemouth,
+238,24,46540.625,"Stadium, Town",Man Utd,Chelsea,
+239,24,46540.625,"Stadium, Town",Nott'm Forest,Brentford,
+240,24,46540.625,"Stadium, Town",Sunderland,Aston Villa,
+241,25,46662.83333,"Stadium, Town",Aston Villa,Bournemouth,
+242,25,46662.83333,"Stadium, Town",Coventry,Liverpool,
+243,25,46662.83333,"Stadium, Town",Crystal Palace,Brentford,
+244,25,46662.83333,"Stadium, Town",Everton,Leeds,
+245,25,46662.83333,"Stadium, Town",Fulham,Nott'm Forest,
+246,25,46662.83333,"Stadium, Town",Hull,Sunderland,
+247,25,46662.83333,"Stadium, Town",Ipswich,Arsenal,
+248,25,46662.83333,"Stadium, Town",Man Utd,Brighton,
+249,25,46662.83333,"Stadium, Town",Newcastle,Chelsea,
+250,25,46662.83333,"Stadium, Town",Spurs,Man City,
+251,26,20/02/2027 15:00,"Stadium, Town",Bournemouth,Crystal Palace,
+252,26,20/02/2027 15:00,"Stadium, Town",Arsenal,Fulham,
+253,26,20/02/2027 15:00,"Stadium, Town",Brentford,Coventry,
+254,26,20/02/2027 15:00,"Stadium, Town",Brighton,Spurs,
+255,26,20/02/2027 15:00,"Stadium, Town",Chelsea,Ipswich,
+256,26,20/02/2027 15:00,"Stadium, Town",Leeds,Aston Villa,
+257,26,20/02/2027 15:00,"Stadium, Town",Liverpool,Hull,
+258,26,20/02/2027 15:00,"Stadium, Town",Man City,Newcastle,
+259,26,20/02/2027 15:00,"Stadium, Town",Nott'm Forest,Man Utd,
+260,26,20/02/2027 15:00,"Stadium, Town",Sunderland,Everton,
+261,27,27/02/2027 15:00,"Stadium, Town",Aston Villa,Chelsea,
+262,27,27/02/2027 15:00,"Stadium, Town",Coventry,Bournemouth,
+263,27,27/02/2027 15:00,"Stadium, Town",Crystal Palace,Sunderland,
+264,27,27/02/2027 15:00,"Stadium, Town",Everton,Nott'm Forest,
+265,27,27/02/2027 15:00,"Stadium, Town",Fulham,Leeds,
+266,27,27/02/2027 15:00,"Stadium, Town",Hull,Man City,
+267,27,27/02/2027 15:00,"Stadium, Town",Ipswich,Brighton,
+268,27,27/02/2027 15:00,"Stadium, Town",Man Utd,Arsenal,
+269,27,27/02/2027 15:00,"Stadium, Town",Newcastle,Brentford,
+270,27,27/02/2027 15:00,"Stadium, Town",Spurs,Liverpool,
+271,28,46449.83333,"Stadium, Town",Bournemouth,Spurs,
+272,28,46449.83333,"Stadium, Town",Arsenal,Crystal Palace,
+273,28,46449.83333,"Stadium, Town",Brentford,Ipswich,
+274,28,46449.83333,"Stadium, Town",Brighton,Fulham,
+275,28,46449.83333,"Stadium, Town",Chelsea,Coventry,
+276,28,46449.83333,"Stadium, Town",Leeds,Hull,
+277,28,46449.83333,"Stadium, Town",Liverpool,Aston Villa,
+278,28,46449.83333,"Stadium, Town",Man City,Everton,
+279,28,46449.83333,"Stadium, Town",Nott'm Forest,Newcastle,
+280,28,46449.83333,"Stadium, Town",Sunderland,Man Utd,
+281,29,13/03/2027 15:00,"Stadium, Town",Bournemouth,Newcastle,
+282,29,13/03/2027 15:00,"Stadium, Town",Aston Villa,Hull,
+283,29,13/03/2027 15:00,"Stadium, Town",Chelsea,Arsenal,
+284,29,13/03/2027 15:00,"Stadium, Town",Coventry,Man City,
+285,29,13/03/2027 15:00,"Stadium, Town",Crystal Palace,Fulham,
+286,29,13/03/2027 15:00,"Stadium, Town",Leeds,Brighton,
+287,29,13/03/2027 15:00,"Stadium, Town",Liverpool,Ipswich,
+288,29,13/03/2027 15:00,"Stadium, Town",Man Utd,Everton,
+289,29,13/03/2027 15:00,"Stadium, Town",Sunderland,Brentford,
+290,29,13/03/2027 15:00,"Stadium, Town",Spurs,Nott'm Forest,
+291,30,20/03/2027 15:00,"Stadium, Town",Arsenal,Sunderland,
+292,30,20/03/2027 15:00,"Stadium, Town",Brentford,Bournemouth,
+293,30,20/03/2027 15:00,"Stadium, Town",Brighton,Coventry,
+294,30,20/03/2027 15:00,"Stadium, Town",Everton,Spurs,
+295,30,20/03/2027 15:00,"Stadium, Town",Fulham,Liverpool,
+296,30,20/03/2027 15:00,"Stadium, Town",Hull,Chelsea,
+297,30,20/03/2027 15:00,"Stadium, Town",Ipswich,Crystal Palace,
+298,30,20/03/2027 15:00,"Stadium, Town",Man City,Man Utd,
+299,30,20/03/2027 15:00,"Stadium, Town",Newcastle,Leeds,
+300,30,20/03/2027 15:00,"Stadium, Town",Nott'm Forest,Aston Villa,
+301,31,46664.625,"Stadium, Town",Bournemouth,Man City,
+302,31,46664.625,"Stadium, Town",Aston Villa,Brighton,
+303,31,46664.625,"Stadium, Town",Chelsea,Fulham,
+304,31,46664.625,"Stadium, Town",Coventry,Arsenal,
+305,31,46664.625,"Stadium, Town",Crystal Palace,Everton,
+306,31,46664.625,"Stadium, Town",Leeds,Nott'm Forest,
+307,31,46664.625,"Stadium, Town",Liverpool,Newcastle,
+308,31,46664.625,"Stadium, Town",Man Utd,Hull,
+309,31,46664.625,"Stadium, Town",Sunderland,Ipswich,
+310,31,46664.625,"Stadium, Town",Spurs,Brentford,
+311,32,17/04/2027 15:00,"Stadium, Town",Arsenal,Aston Villa,
+312,32,17/04/2027 15:00,"Stadium, Town",Brentford,Leeds,
+313,32,17/04/2027 15:00,"Stadium, Town",Brighton,Chelsea,
+314,32,17/04/2027 15:00,"Stadium, Town",Everton,Bournemouth,
+315,32,17/04/2027 15:00,"Stadium, Town",Fulham,Sunderland,
+316,32,17/04/2027 15:00,"Stadium, Town",Hull,Coventry,
+317,32,17/04/2027 15:00,"Stadium, Town",Ipswich,Man Utd,
+318,32,17/04/2027 15:00,"Stadium, Town",Man City,Crystal Palace,
+319,32,17/04/2027 15:00,"Stadium, Town",Newcastle,Spurs,
+320,32,17/04/2027 15:00,"Stadium, Town",Nott'm Forest,Liverpool,
+321,33,24/04/2027 15:00,"Stadium, Town",Bournemouth,Arsenal,
+322,33,24/04/2027 15:00,"Stadium, Town",Aston Villa,Coventry,
+323,33,24/04/2027 15:00,"Stadium, Town",Brentford,Fulham,
+324,33,24/04/2027 15:00,"Stadium, Town",Chelsea,Man City,
+325,33,24/04/2027 15:00,"Stadium, Town",Everton,Brighton,
+326,33,24/04/2027 15:00,"Stadium, Town",Leeds,Liverpool,
+327,33,24/04/2027 15:00,"Stadium, Town",Man Utd,Crystal Palace,
+328,33,24/04/2027 15:00,"Stadium, Town",Newcastle,Ipswich,
+329,33,24/04/2027 15:00,"Stadium, Town",Nott'm Forest,Sunderland,
+330,33,24/04/2027 15:00,"Stadium, Town",Spurs,Hull,
+331,34,46392.625,"Stadium, Town",Arsenal,Spurs,
+332,34,46392.625,"Stadium, Town",Brighton,Nott'm Forest,
+333,34,46392.625,"Stadium, Town",Coventry,Man Utd,
+334,34,46392.625,"Stadium, Town",Crystal Palace,Aston Villa,
+335,34,46392.625,"Stadium, Town",Fulham,Everton,
+336,34,46392.625,"Stadium, Town",Hull,Bournemouth,
+337,34,46392.625,"Stadium, Town",Ipswich,Leeds,
+338,34,46392.625,"Stadium, Town",Liverpool,Chelsea,
+339,34,46392.625,"Stadium, Town",Man City,Brentford,
+340,34,46392.625,"Stadium, Town",Sunderland,Newcastle,
+341,35,46604.625,"Stadium, Town",Bournemouth,Man Utd,
+342,35,46604.625,"Stadium, Town",Brentford,Aston Villa,
+343,35,46604.625,"Stadium, Town",Brighton,Sunderland,
+344,35,46604.625,"Stadium, Town",Everton,Hull,
+345,35,46604.625,"Stadium, Town",Fulham,Ipswich,
+346,35,46604.625,"Stadium, Town",Leeds,Arsenal,
+347,35,46604.625,"Stadium, Town",Man City,Liverpool,
+348,35,46604.625,"Stadium, Town",Newcastle,Coventry,
+349,35,46604.625,"Stadium, Town",Nott'm Forest,Crystal Palace,
+350,35,46604.625,"Stadium, Town",Spurs,Chelsea,
+351,36,15/05/2027 15:00,"Stadium, Town",Arsenal,Nott'm Forest,
+352,36,15/05/2027 15:00,"Stadium, Town",Aston Villa,Newcastle,
+353,36,15/05/2027 15:00,"Stadium, Town",Chelsea,Everton,
+354,36,15/05/2027 15:00,"Stadium, Town",Coventry,Spurs,
+355,36,15/05/2027 15:00,"Stadium, Town",Crystal Palace,Brighton,
+356,36,15/05/2027 15:00,"Stadium, Town",Hull,Fulham,
+357,36,15/05/2027 15:00,"Stadium, Town",Ipswich,Man City,
+358,36,15/05/2027 15:00,"Stadium, Town",Liverpool,Brentford,
+359,36,15/05/2027 15:00,"Stadium, Town",Man Utd,Leeds,
+360,36,15/05/2027 15:00,"Stadium, Town",Sunderland,Bournemouth,
+361,37,23/05/2027 15:00,"Stadium, Town",Bournemouth,Chelsea,
+362,37,23/05/2027 15:00,"Stadium, Town",Brentford,Hull,
+363,37,23/05/2027 15:00,"Stadium, Town",Brighton,Liverpool,
+364,37,23/05/2027 15:00,"Stadium, Town",Everton,Arsenal,
+365,37,23/05/2027 15:00,"Stadium, Town",Fulham,Coventry,
+366,37,23/05/2027 15:00,"Stadium, Town",Leeds,Sunderland,
+367,37,23/05/2027 15:00,"Stadium, Town",Man City,Aston Villa,
+368,37,23/05/2027 15:00,"Stadium, Town",Newcastle,Crystal Palace,
+369,37,23/05/2027 15:00,"Stadium, Town",Nott'm Forest,Ipswich,
+370,37,23/05/2027 15:00,"Stadium, Town",Spurs,Man Utd,
+371,38,30/05/2027 16:00,"Stadium, Town",Arsenal,Brighton,
+372,38,30/05/2027 16:00,"Stadium, Town",Aston Villa,Spurs,
+373,38,30/05/2027 16:00,"Stadium, Town",Chelsea,Brentford,
+374,38,30/05/2027 16:00,"Stadium, Town",Coventry,Nott'm Forest,
+375,38,30/05/2027 16:00,"Stadium, Town",Crystal Palace,Leeds,
+376,38,30/05/2027 16:00,"Stadium, Town",Hull,Newcastle,
+377,38,30/05/2027 16:00,"Stadium, Town",Ipswich,Everton,
+378,38,30/05/2027 16:00,"Stadium, Town",Liverpool,Bournemouth,
+379,38,30/05/2027 16:00,"Stadium, Town",Man Utd,Fulham,
+380,38,30/05/2027 16:00,"Stadium, Town",Sunderland,Man City,

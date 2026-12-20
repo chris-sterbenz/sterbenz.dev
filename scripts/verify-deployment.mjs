@@ -35,6 +35,24 @@ async function verify() {
     options,
   );
   if (missing.status !== 404) throw new Error("Unknown paths must return 404");
+  // The unlisted Bottom Table Bash page and its live results relay.
+  const bash = await fetch(new URL("/bottom-table-bash/", origin), options);
+  if (!bash.ok || !bash.headers.get("x-robots-tag")?.includes("noindex"))
+    throw new Error("Bottom Table Bash page is unavailable");
+  if (
+    !bash.headers.get("content-type")?.startsWith("text/html") ||
+    bash.headers.get("content-disposition")
+  )
+    throw new Error("Bottom Table Bash page must open as a web page");
+  const results = await fetch(
+    new URL("/bottom-table-bash/data.json", origin),
+    options,
+  );
+  // The feed is a third party, so its failure warns rather than failing the release.
+  if (!results.ok || !Array.isArray((await results.json()).matches))
+    console.warn(
+      `::warning::Bottom Table Bash results feed answered ${results.status}`,
+    );
 }
 for (let attempt = 1; attempt <= 12; attempt++) {
   try {
