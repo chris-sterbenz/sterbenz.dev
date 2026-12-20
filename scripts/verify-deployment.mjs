@@ -48,8 +48,11 @@ async function verify() {
     new URL("/bash-8qmkys6x/data.json", origin),
     options,
   );
+  // The feed is a third party, so its failure warns rather than failing the release.
   if (!results.ok || !Array.isArray((await results.json()).matches))
-    throw new Error("Bottom Table Bash results feed is unavailable");
+    console.warn(
+      `::warning::Bottom Table Bash results feed answered ${results.status}`,
+    );
 }
 for (let attempt = 1; attempt <= 12; attempt++) {
   try {

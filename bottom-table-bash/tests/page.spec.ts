@@ -83,6 +83,18 @@ test("says so when the feed cannot be read", async ({ page }) => {
   await expect(page.locator("#leaderboard")).toContainText("didn’t load");
 });
 
+test("refuses a feed that renames a club rather than show wrong scores", async ({
+  page,
+}) => {
+  await serve(
+    page,
+    feed.map((r) => r.map((v) => (v === "Hull" ? "Hull City" : v))),
+  );
+  await page.goto(`${PAGE_PATH}/`);
+  await expect(page.locator("#leaderboard")).toContainText("didn’t load");
+  await expect(page.locator("#league")).toContainText("didn’t load");
+});
+
 test("is unlisted: not linked from the site and kept out of search", async ({
   page,
   request,

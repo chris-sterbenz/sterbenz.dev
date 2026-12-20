@@ -121,6 +121,8 @@ test("the page gets its own script-allowing policy and stays out of search", asy
   assert.match(response.headers.get("x-robots-tag"), /noindex/);
   assert.equal(response.headers.get("cache-control"), "no-cache");
   assert.equal(response.headers.get("content-disposition"), null);
+  assert.equal(response.headers.get("x-content-type-options"), "nosniff");
+  assert.equal(response.headers.get("x-frame-options"), "DENY");
 });
 
 test("the bare path redirects to the page", async () => {

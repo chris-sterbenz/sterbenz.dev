@@ -21,10 +21,20 @@
     data: (id) => {
       if (failed) return { status: "error", data: [] };
       if (!ready) return { status: "loading", data: [] };
-      if (!(id in cache))
-        cache[id] = calcs[id]
-          ? calcs[id].fn(...calcs[id].inputs.map((i) => dash.data(i).data))
-          : loaders[id].fn({ answer: { values: raw[id] } });
+      if (!(id in cache)) {
+        try {
+          const inputs = calcs[id] ? calcs[id].inputs.map(dash.data) : [];
+          const bad = inputs.find((g) => g.status !== "ok");
+          if (bad) return bad;
+          cache[id] = calcs[id]
+            ? calcs[id].fn(...inputs.map((g) => g.data))
+            : loaders[id].fn({ answer: { values: raw[id] } });
+        } catch (error) {
+          console.warn(`Couldn't work out ${id}:`, error);
+          cache[id] = error;
+        }
+      }
+      if (cache[id] instanceof Error) return { status: "error", data: [] };
       return { status: "ok", data: cache[id] };
     },
   };
@@ -128,18 +138,10 @@
       const kickoff = (text) => {
         const p = /^(\d{1,2})\/(\d{1,2})\/(\d{4}) (\d{1,2}):(\d{2})/.exec(text);
         if (p) return toUtc(+p[3], +p[2], +p[1], +p[4], +p[5]);
-        const serial = Number(text);
-        if (!text || Number.isNaN(serial)) return null;
-        const s = new Date(Math.round((serial - 25569) * 1440) * 60000);
-        return toUtc(
-          s.getUTCFullYear(),
-          s.getUTCDate(),
-          s.getUTCMonth() + 1,
-          s.getUTCHours(),
-          s.getUTCMinutes(),
-        );
+        return null;
       };
-      return answer.values
+      const known = new Set(OPTA.map(([club]) => club));
+      const rows = answer.values
         .slice(1)
         .filter((r) => r[4] && r[5])
         .map((r) => {
@@ -154,6 +156,14 @@
             awayGoals: score ? +score[2] : null,
           };
         });
+      // A club spelled differently from Opta's table would drop out of every
+      // score without a trace, so refuse the feed instead.
+      const unknown = [
+        ...new Set(rows.flatMap((m) => [m.home, m.away])),
+      ].filter((club) => !known.has(club));
+      if (unknown.length)
+        throw new Error(`Clubs not in Opta's table: ${unknown.join(", ")}`);
+      return rows;
     },
   });
 

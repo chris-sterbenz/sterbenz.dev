@@ -28,6 +28,9 @@ const PAGE_HEADERS = {
     "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
   "X-Robots-Tag": "noindex, nofollow, noarchive",
   "Referrer-Policy": "no-referrer",
+  "X-Content-Type-Options": "nosniff",
+  "X-Frame-Options": "DENY",
+  "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
 };
 
 // RFC 4180 CSV: quoted fields, doubled quotes, CRLF or LF line ends, optional BOM.
@@ -98,6 +101,7 @@ async function data(request, ctx, fetcher) {
       "Content-Type": "application/json; charset=utf-8",
       "Cache-Control": `public, max-age=${FRESH_SECONDS}`,
       "X-Robots-Tag": PAGE_HEADERS["X-Robots-Tag"],
+      "X-Content-Type-Options": "nosniff",
     },
   });
   if (cache) ctx.waitUntil(cache.put(key, response.clone()));

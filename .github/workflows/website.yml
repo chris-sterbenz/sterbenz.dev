@@ -32,7 +32,9 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: npm test
       - run: npm run test:bash
+      # Fixture Download is a third party: an outage warns but doesn't block the site.
       - name: Check the live results feed
+        continue-on-error: true
         run: node bottom-table-bash/tests/live-feed.mjs
       - run: npm run deploy:check
       - run: node scripts/stamp-build.mjs
