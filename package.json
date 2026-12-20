@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node bottom-table-bash/build.mjs",
     "preview": "astro preview",
     "check": "astro check",
     "test": "playwright test",
@@ -16,10 +16,12 @@
     "format:check": "prettier --check .",
     "deploy:check": "wrangler deploy --env=\"\" --dry-run",
     "deploy": "wrangler deploy --env=\"\"",
-    "deploy:preview": "wrangler deploy --env preview"
+    "deploy:preview": "wrangler deploy --env preview",
+    "test:bash": "node --test bottom-table-bash/tests/worker.test.js && playwright test --config bottom-table-bash/playwright.config.ts"
   },
   "dependencies": {
-    "astro": "7.4.1"
+    "astro": "7.4.1",
+    "d3": "7.9.0"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.11",

@@ -1,6 +1,6 @@
 # sterbenz.dev
 
-A single-page personal website for Chris Sterbenz. Built with Astro, semantic HTML, and plain CSS. No client JavaScript, web fonts, animations, analytics, or runtime server.
+A single-page personal website for Chris Sterbenz. Built with Astro, semantic HTML, and plain CSS. No client JavaScript, web fonts, animations, analytics, or runtime server. The one exception is an unlisted page kept entirely in [`bottom-table-bash/`](bottom-table-bash/README.md).
 
 ## Development
 

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="dark" />
+    <title>Bottom Table Bash standings</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="d3.min.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="btb">
+      <header class="btb-top">
+        <div class="btb-in">
+          <h1 id="title">Bottom Table Bash</h1>
+          <p class="find">
+            <b data-draw="t-leader">—</b> leads with
+            <span data-draw="t-club">—</span>,
+            <b data-draw="t-lead">—</b> points clear of
+            <span data-draw="t-second">—</span>.
+          </p>
+          <small
+            >Score is points won minus the points Opta expected by this stage.
+            Results through <span data-draw="t-through">—</span>,
+            <span data-draw="t-counted">—</span> of
+            <span data-draw="t-total">—</span> matches played. Data read
+            <span data-draw="updated">—</span>.</small
+          >
+        </div>
+      </header>
+      <div
+        id="leaderboard"
+        class="btb-board dash-skeleton"
+        data-draw="board"
+      ></div>
+      <section>
+        <div class="btb-in">
+          <h2 id="race-title">The race so far</h2>
+          <p class="lede">
+            Each player’s +/- after every match their club has played. The zero
+            line is exactly what Opta expected.
+          </p>
+          <div id="race" class="btb-chart dash-skeleton" data-draw="race"></div>
+          <div class="btb-tiles" id="tiles">
+            <div>
+              <span class="k">Hottest, last five</span
+              ><span class="big" data-draw="t-hot">—</span>
+              <p>
+                <b data-draw="t-hotDelta">—</b> against par, from
+                <span data-draw="t-hotForm">—</span>
+              </p>
+            </div>
+            <div>
+              <span class="k">Coldest, last five</span
+              ><span class="big" data-draw="t-cold">—</span>
+              <p>
+                <b data-draw="t-coldDelta">—</b> against par, from
+                <span data-draw="t-coldForm">—</span>
+              </p>
+            </div>
+            <div>
+              <span class="k">Hardest run-in</span
+              ><span class="big" data-draw="t-hard">—</span>
+              <p>
+                Average opponent left is rated
+                <b data-draw="t-hardOpp">—</b> points by Opta
+              </p>
+            </div>
+            <div>
+              <span class="k">Best pick nobody made</span
+              ><span class="big" data-draw="t-missed">—</span>
+              <p>
+                <b data-draw="t-missedDelta">—</b>, which would rank
+                <b data-draw="t-missedRank">—</b> on the board
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="alt">
+        <div class="btb-in">
+          <h2 id="odds-title">Who wins from here</h2>
+          <p class="lede">
+            <span data-draw="t-favourite">—</span> is the favourite, winning
+            <span data-draw="t-favouriteWin">—</span> of 5,000 simulated
+            seasons. The dot is the average final +/-, and the bar holds the
+            middle 80% of finishes.
+          </p>
+          <div class="btb-heads">
+            <span>Player</span><span>Chance of winning the Bash</span
+            ><span>Final +/-</span>
+          </div>
+          <div id="odds" class="btb-odds dash-skeleton" data-draw="odds"></div>
+          <details>
+            <summary>How the simulation works</summary>
+            <p>
+              This is this page’s own model, not Opta’s. Each club’s strength
+              blends Opta’s frozen 4 September prediction, counted as 20
+              matches, with its results so far. Goals are drawn from a Poisson
+              distribution with home advantage, and the scale was set so that a
+              season played with Opta’s rates gives back Opta’s points totals.
+              It knows nothing of injuries, transfers or managers.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section>
+        <div class="btb-in">
+          <h2 id="next-title">What the next match is worth</h2>
+          <p class="lede">
+            Chance of each result, and how far it would move the player’s +/-.
+            Kickoffs are in your time zone.
+          </p>
+          <div id="next" class="btb-next dash-skeleton" data-draw="next"></div>
+        </div>
+      </section>
+      <section class="alt">
+        <div class="btb-in">
+          <h2 id="stats-title">Under the numbers</h2>
+          <p class="lede">
+            Best in each column is in lime. Opponent ratings are average Opta
+            predicted points, so a higher figure means harder matches.
+          </p>
+          <div
+            class="scroll gap-14"
+            tabindex="0"
+            role="region"
+            aria-labelledby="stats-title"
+          >
+            <table class="btb-stats" id="stats">
+              <thead>
+                <tr>
+                  <th>Player</th>
+                  <th>Played</th>
+                  <th>Points</th>
+                  <th>PPG</th>
+                  <th>Opta total</th>
+                  <th>38-match pace</th>
+                  <th>Behind leader</th>
+                  <th>Last five</th>
+                  <th>Home PPG</th>
+                  <th>Away PPG</th>
+                  <th>Goals for</th>
+                  <th>Goals against</th>
+                  <th>Clean sheets</th>
+                  <th>Failed to score</th>
+                  <th>Opponents faced</th>
+                  <th>Opponents left</th>
+                </tr>
+              </thead>
+              <tbody data-draw="stats"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="btb-in">
+          <h2 id="duel-title">Head to head</h2>
+          <p class="lede">
+            <span data-draw="t-duel">—</span> has taken the most from the other
+            five, with <span data-draw="t-duelPoints">—</span> points in
+            <span data-draw="t-duelPlayed">—</span> meetings. Read across for
+            home matches: green is a home win, coral an away win, pale a draw.
+          </p>
+          <div
+            id="duels"
+            class="btb-duel btb-duels dash-skeleton"
+            data-draw="duels"
+          ></div>
+        </div>
+      </section>
+      <section class="alt">
+        <div class="btb-in">
+          <h2 id="all-title">The whole league against Opta</h2>
+          <p class="lede">
+            League table with every club’s +/- on the same terms. Clubs in the
+            Bash are in lime.
+          </p>
+          <table class="btb-all gap-14" id="league">
+            <thead>
+              <tr>
+                <th><span aria-label="Position">#</span></th>
+                <th>Club</th>
+                <th>P</th>
+                <th>GD</th>
+                <th>Pts</th>
+                <th>Opta</th>
+                <th>+/-</th>
+                <th><span class="sr-only">+/- bar</span></th>
+              </tr>
+            </thead>
+            <tbody data-draw="league"></tbody>
+          </table>
+        </div>
+      </section>
+      <footer class="btb-in btb-foot">
+        Results from Fixture Download. Expected points are Opta’s predictions,
+        frozen on 4 September 2026. Scores are recomputed in your browser from
+        the live Fixture Download feed, checked every minute.
+      </footer>
+    </main>
+  </body>
+</html>

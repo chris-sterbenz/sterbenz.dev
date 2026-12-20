@@ -3,12 +3,16 @@
   "name": "sterbenz-dev",
   "account_id": "910226764400d7d81440a4bed72cb8e8",
   "compatibility_date": "2026-10-19",
+  // Runs only for the unlisted Bottom Table Bash page; see bottom-table-bash/README.md.
+  "main": "bottom-table-bash/worker/index.js",
   "workers_dev": false,
   "preview_urls": false,
   "routes": [{ "pattern": "sterbenz.dev", "custom_domain": true }],
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "not_found_handling": "none",
+    "run_worker_first": ["/bash-8qmkys6x", "/bash-8qmkys6x/*"],
   },
   "env": {
     "preview": {
@@ -16,7 +20,12 @@
       "workers_dev": true,
       "preview_urls": false,
       "routes": [],
-      "assets": { "directory": "./dist", "not_found_handling": "none" },
+      "assets": {
+        "directory": "./dist",
+        "binding": "ASSETS",
+        "not_found_handling": "none",
+        "run_worker_first": ["/bash-8qmkys6x", "/bash-8qmkys6x/*"],
+      },
     },
   },
 }

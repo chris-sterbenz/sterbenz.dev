@@ -1,0 +1,47 @@
+{
+  "capturedAt": "2026-12-20T16:21:37Z",
+  "players": [
+    {
+      "player": "Chris",
+      "club": "Fulham",
+      "played": 16,
+      "points": 13,
+      "delta": -4.5
+    },
+    {
+      "player": "Nik",
+      "club": "Leeds",
+      "played": 16,
+      "points": 27,
+      "delta": 6.0
+    },
+    {
+      "player": "Tim",
+      "club": "Sunderland",
+      "played": 15,
+      "points": 13,
+      "delta": -4.8
+    },
+    {
+      "player": "Tommy",
+      "club": "Nott'm Forest",
+      "played": 15,
+      "points": 15,
+      "delta": -3.0
+    },
+    {
+      "player": "Marmy",
+      "club": "Hull",
+      "played": 16,
+      "points": 24,
+      "delta": 4.3
+    },
+    {
+      "player": "Danny",
+      "club": "Ipswich",
+      "played": 15,
+      "points": 12,
+      "delta": -5.2
+    }
+  ]
+}

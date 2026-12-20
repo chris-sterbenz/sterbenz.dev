@@ -35,6 +35,16 @@ async function verify() {
     options,
   );
   if (missing.status !== 404) throw new Error("Unknown paths must return 404");
+  // The unlisted Bottom Table Bash page and its live results relay.
+  const bash = await fetch(new URL("/bash-8qmkys6x/", origin), options);
+  if (!bash.ok || !bash.headers.get("x-robots-tag")?.includes("noindex"))
+    throw new Error("Bottom Table Bash page is unavailable");
+  const results = await fetch(
+    new URL("/bash-8qmkys6x/data.json", origin),
+    options,
+  );
+  if (!results.ok || !Array.isArray((await results.json()).matches))
+    throw new Error("Bottom Table Bash results feed is unavailable");
 }
 for (let attempt = 1; attempt <= 12; attempt++) {
   try {
